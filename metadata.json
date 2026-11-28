@@ -1,0 +1,6 @@
+{
+  "name": "Sota AI 7.0",
+  "description": "Собственный ИИ-помощник Sota AI 7.0: чат, история переписок, студия текстов, изображений и видео, а также архитектура для подключения собственной модели Transformer.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
